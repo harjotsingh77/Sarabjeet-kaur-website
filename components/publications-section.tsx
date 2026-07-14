@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion, Variants } from 'framer-motion'
 import { FileText, BookOpen, Calendar, Hash, Award } from 'lucide-react'
 
 interface Publication {
@@ -35,17 +35,17 @@ const typeConfig = {
   'Book Chapter': { icon: BookOpen, color: 'text-amber-600 bg-amber-50 border-amber-100', label: 'Book Chapter' },
 } as const
 
-const containerVariants = {
+const containerVariants: Variants = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.05 } },
 }
 
-const cardVariants = {
+const cardVariants: Variants = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 60, damping: 15 } },
 }
 
-const yearVariants = {
+const yearVariants: Variants = {
   hidden: { opacity: 0, y: 20 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
 }

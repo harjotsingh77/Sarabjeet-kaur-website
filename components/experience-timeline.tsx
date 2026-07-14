@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useRef, useEffect } from 'react'
-import { motion } from 'framer-motion'
+import { motion, Variants } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 
 interface ExperienceCard {
@@ -80,7 +80,7 @@ const experienceData: ExperienceCard[] = [
   },
 ]
 
-const cardStagger = {
+const cardStagger: Variants = {
   hidden: {},
   visible: {
     transition: {
@@ -89,7 +89,7 @@ const cardStagger = {
   },
 }
 
-const cardItem = {
+const cardItem: Variants = {
   hidden: { opacity: 0, y: 40, scale: 0.96 },
   visible: {
     opacity: 1,
@@ -179,6 +179,7 @@ export function ExperienceCards() {
     if (!el) return
 
     function checkScroll() {
+      if (!el) return
       setCanScrollLeft(el.scrollLeft > 10)
       setCanScrollRight(el.scrollLeft < el.scrollWidth - el.clientWidth - 10)
     }
