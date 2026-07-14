@@ -1,0 +1,8 @@
+{"timestamp":"00:00:00.377","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:02.270","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:01:06.261","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:01:06.291","source":"Server","level":"WARN","message":"[browser] \"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\" \"(file:///Users/harjotsingh/projects/Sarabjeet website/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)\""}
+{"timestamp":"00:01:06.291","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
+{"timestamp":"00:01:10.647","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:05:27.651","source":"Server","level":"LOG","message":"✓ Compiled in 56ms"}
+{"timestamp":"00:05:47.047","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
